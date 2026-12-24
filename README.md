@@ -1,16 +1,31 @@
-## Hi there 👋
+# Sup, I'm PrismSaunders 🎸
 
-<!--
-**PrismSaunders/PrismSaunders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Thinking about type systems
 
-Here are some ideas to get you started:
+I'm a backend developer. Minimal code, maximal vibes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Beyond code
+
+- Loves retro computing
+- Happiest with a coffee and a blank page
+
+## A few things about me
+
+- 🌱 Learning Danish and Arabic
+- 🔭 Currently building a tiny web service
+- 📍 Based in Zagreb Croatia
+- 💬 Ask me about side projects
+
+## Languages
+
+- Speaks Lithuanian & German
+
+## Currently
+
+- 🧪 Exploring performance
+- 🔨 Building a bot for personal use
+- 📚 Learning Swift and JavaScript
+
+## Daily drivers
+
+- JavaScript & React, Kotlin, Python & Flask, Bash, Lua, Go & PostgreSQL
